@@ -1,0 +1,81 @@
+/* General reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* Container for page content */
+.container {
+  padding: 20px;
+}
+
+/* Navbar styling */
+nav {
+  background-color: #222;
+  padding: 10px 20px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav ul li a:hover {
+  color: #ff9800;
+}
+
+/* Page headings */
+h2 {
+  color: #444;
+  margin-bottom: 10px;
+}
+
+/* Dashboard */
+.dashboard {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Upload Image */
+.upload {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Live Camera */
+.camera {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Reports */
+.reports {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Criminal DB */
+.criminal-db {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}

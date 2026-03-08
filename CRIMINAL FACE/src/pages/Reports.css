@@ -1,0 +1,36 @@
+.reports-container {
+  padding: 2rem;
+  animation: fadeIn 1s ease-in;
+}
+
+button {
+  margin: 1rem 0;
+  background: #00d4ff;
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.3s;
+}
+
+button:hover {
+  background: #0099cc;
+  transform: scale(1.05);
+}
+
+.reports-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.reports-table th, .reports-table td {
+  border: 1px solid #ddd;
+  padding: 0.8rem;
+  text-align: center;
+}
+
+.reports-table tr:hover {
+  background: #f0faff;
+}
